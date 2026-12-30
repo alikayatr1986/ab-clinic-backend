@@ -1,0 +1,10 @@
+version: "2"
+sql:
+  - engine: postgresql
+    schema: migrations
+    queries: internal/modules/foundation/queries.sql
+    gen:
+      go:
+        package: foundationdb
+        out: internal/modules/foundation/internal/foundationdb
+        sql_package: pgx/v5
